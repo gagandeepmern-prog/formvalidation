@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    
+<head>
+    <link href="css/style.css" rel="stylesheet"/>
+</head>
+<body>
+  {{>header}}
+
+
+<form method="GET" action="/search" >
+    <input type="text" name="nam" value="{{queries}}">
+    <button type="submit">  Search  </button>
+</form>
+
+<table border="1" cellpadding="9">
+    <tr>
+        <th> Name </th>
+        <th>Email</th>
+        <th>Age</th>
+    </tr
+    >
+
+</body>
+</html>

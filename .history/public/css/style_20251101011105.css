@@ -1,0 +1,403 @@
+    * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+     
+    body {
+        background-color: rgb(68, 86, 95);
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+        padding: 30px;
+   
+    }
+        #formdiv {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+             background: linear-gradient(90deg, #7a5b7f 0%, #b288e5 100%);
+        }
+        #innerdiv {
+            width: 100%;
+            padding: 20px;
+            text-align: center;
+            background: linear-gradient(90deg, #817b82 0%, #645a6f 100%);
+            border-radius: 35px;
+            box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.7);
+            margin-top: 15px;
+        }
+        #logo {
+            background: linear-gradient(90deg, #ed47ff 0%, #f77173 100%);
+            border-radius: 22px;
+            text-align: center;
+            padding: 5px 25px;
+            margin-bottom: 30px;
+            margin-top: 20px;
+            color: white;
+            font-size: 23px;
+        }
+        #logo:hover {
+            background: linear-gradient(90deg, #da2bf1 0%, #fa1519 100%);
+            transform: scale(1.02);
+        }
+        h2 {
+            margin-bottom: 30px;
+            color: #333;
+            font-size: 22px;
+        }
+        form {
+            /* background: white; */
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.3);
+            margin: 0 auto;
+            width: 100%;
+            /* margin-top: 0px; */
+        }
+        label {
+            display: block;
+            text-align: left;
+            margin: 0px 0 2px;
+            font-weight: bold;
+            color: #444;
+            padding-left: 20px; /* Right shift for labels */
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="number"],
+        input[type="password"] {
+            width: calc(400px - 30px);
+            padding: 3px;
+            margin-bottom: 0px;
+            border: 1px solid #ccc;
+            border-radius: 12px;
+            box-sizing: border-box;
+            margin-left: 30px; /* Right shift for input fields */
+            font-size: 14px;
+            font-weight: bold;
+        }
+        .radio-group {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 5px 0;
+            padding-left: 30px; /* Right shift for radio group */
+        }
+        .radio-group label {
+            display: inline-block;
+            margin: 0;
+            font-weight: normal;
+            padding-left: 5px;
+        }
+        #fbtn {
+            background: linear-gradient(90deg, #2eabfe 0%, #6143e2 100%);
+            border-radius: 20px;
+            padding: 5px 20px;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            margin-top: 20px;
+            width: 150px;
+            transition: all 0.3s ease;
+        }
+
+        #fbtn:hover {
+            background: linear-gradient(90deg, #d84eea 0%, #e93336 100%);
+            transform: scale(1.05);
+        }
+
+
+
+
+
+ /* Responsive adjustments */
+        @media (max-width: 650px) {
+            #innerdiv {
+                width: 95%;
+                padding: 20px;
+            }
+            form {
+                width: 100%;
+                padding: 20px;
+            }
+            .radio-group {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+
+
+
+
+
+
+
+        #indexbtn {
+            background: linear-gradient(90deg, #2eabfe 0%, #6143e2 100%);
+            border-radius: 20px;
+            padding: 0px 100px;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            margin-top: 50px;
+            margin-left: 200px;
+            width: 150px;
+            transition: all 0.3s ease;
+        }
+
+        #indexbtn:hover {
+            background: linear-gradient(90deg, #d84eea 0%, #e93336 100%);
+            transform: scale(1.05);
+        }
+
+        #indexhone{
+            color: #2eabfe;
+             margin-left: 100px;
+            margin-top: 100px;
+        }
+        #indexp{
+            color: #2eabfe;
+            margin-left: 200px;
+        }
+        #indexh{
+            color: #d84eea;
+             margin-left: 180px;
+        } 
+
+
+
+/*      Header part top       */
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 60px 0; /* Add bottom margin for spacing below logo */
+    display: flex;
+    justify-content: center; /* Center the list horizontally */
+    gap: 20px;
+    color: #d91ff1;
+}
+ul li a {
+    text-decoration: none;
+    color: #d91ff1;
+    padding: 5px 16px;
+    font-weight: 500;
+    transition: background 0.2s, color 0.2s;
+    background-color: #e0bae1;
+    border-radius: 14px;
+    margin: 10 0 60px 0; 
+}
+ul li a.btn {
+    background: #007bff;
+    color: #fff;
+    border-radius: 4px;
+    margin: 10 0 60px 0; 
+    
+}
+ul li a:hover {
+    background: #f3e6ff;
+    color: #1a051d;
+    border-radius: 24px;
+    background-color: #ee67f2;
+}
+
+
+
+
+
+/*      Home button Cart DIV 3  */
+#maincart{
+    display: flex;
+} 
+#cart,#cart1,#cart2{
+    width: 200px;
+    height: 200px;
+    background-color: skyblue;
+    border-radius: 20px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.3);
+    margin: 50px 0px 0px 90px;
+    padding: 1% ;
+}
+#cart h3{
+    margin-top: 25px;
+}
+#cart p{
+    margin-top: 25px;
+}
+#cart1 h3{
+    margin-top: 25px;
+}
+#cart1 p{
+    margin-top: 25px;
+}
+#cart2 h3{
+    margin-top: 25px;
+}
+#cart2 p{
+    margin-top: 25px;
+}
+
+#btn,#btn1,#btn2{
+    background: linear-gradient(90deg, #fe2eb2 0%, #6143e2 100%);
+    border-radius: 20px;
+    padding: 4px 10px;
+    margin: 10px 0px 0px 20px;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    width: 50px;
+    transition: all 0.3s ease;
+}
+.login-container{
+    background-color: #342a35;
+    border-radius: 30px;
+    color: #ccc;
+    padding: 30px 10px;
+}
+
+
+
+
+/*    OVERFLOW    handle     delete Issue OKay    */
+
+#store{
+    width: 100%;
+    overflow-x: auto; /* Enables horizontal scroll */
+  border-radius: 10px;
+    
+}
+
+
+
+
+
+
+
+/* Normal clean table */
+table {
+  width: 100%;
+  /* border-collapse: collapse; */
+  margin: 1ch 0;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  text-align: left;
+  border: 1px solid #3f3737;
+}
+/*      Table header      */
+thead {
+  background-color: #777373;
+}
+
+thead th {
+  padding: 10px;
+  border: 1px solid #453c3c;
+  font-weight: bold;
+}
+
+/* Table body rows */
+tbody tr {
+  border-bottom: 1px solid #3a3232;
+}
+/* tbody tr:nth-child(even) {
+  background-color: #e8bff9; 
+}*/
+
+
+
+/* Table cells */
+td {
+  padding: 10px;
+  border: 1px solid #504e4e;
+  padding-bottom: 20px;
+}
+
+
+
+
+/* heading table Latest */
+#storehtwo{
+  padding: 50px 0px 0px 0px;
+}
+
+
+
+
+
+/* Actions column */
+.actions-cell {
+  display: flex;
+  gap: 5px;
+
+}
+.actions-cell a,
+.actions-cell button {
+  padding: 5px 0px;
+  font-size: 13px;
+  border: 1px solid #d5cbcb;
+  background-color: #c7bebe;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+  color: #fff;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.cta {
+  background: linear-gradient(90deg, #ee67f2, #a46ef5);
+  border: none;
+  color: white;
+  padding: 10px 30px;
+  border-radius: 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cta:hover {
+  background: linear-gradient(90deg, #a46ef5, #ee67f2);
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 40px 0;
+}
+
+.feature-card {
+  background-color: #b27ef7;
+  padding: 20px;
+  border-radius: 20px;
+  color: white;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  width: 180px;
+  text-align: center;
+}

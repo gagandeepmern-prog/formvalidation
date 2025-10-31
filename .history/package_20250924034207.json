@@ -1,0 +1,14 @@
+
+{
+  // "type": "module",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "body-parser": "^2.2.0",
+    "connect-mongo": "^5.1.0",
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "hbs": "^4.2.0",
+    "mongoose": "^8.18.1",
+    "multer": "^2.0.2"
+  }
+}

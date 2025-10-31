@@ -1,0 +1,51 @@
+✅project/
+│
+├─ app.js                 # Main server file
+├─ package.json           # Project metadata and dependencies
+├─ db/
+│   └─ conn.js            # MongoDB connection
+├─ models/
+│   └─ register.js        # Mongoose schema & model
+├─ routes/                # Optional: separate route files
+│   └─ userRoutes.js
+├─ views/
+│   ├─ index.hbs
+│   ├─ about.hbs
+│   └─ register.hbs
+├─ public/
+│   ├─ css/
+│   │   └─ style.css
+│   └─ js/
+│       └─ main.js
+└─ middleware/            # Optional: custom middleware
+
+
+
+
+✅ db/conn.js
+
+Connects your app to MongoDB using Mongoose.
+
+
+
+✅ models/register.js
+
+Defines schema & model for your users.
+
+
+
+✅ Summary in Simple Terms
+Line	                                   Action
+await registerEmployee.save()	      Saves the user to MongoDB and waits for the operation to finish.
+res.status(201).render("index")	      Sends the index page as a response with HTTP status 201 (Created).
+
+
+
+
+
+
+CLASSS
+
+->  Here we use to store in Variable not in Object
+-> like Now                 email = req.body.email
+-> like before              email : req

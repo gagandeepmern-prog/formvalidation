@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    
+<head>
+    <link href="css/style.css" rel="stylesheet"/>
+</head>
+<body>
+  {{>header}}
+    <h1>this is update page</h1>
+    <p>this is paragraph option</p>
+<form action="/update" method="POST">
+   
+    <input type="hidden" name="id" value="{{user._id}}"/>
+{{!--  USER is getting from res.render (update ,{user} )        --}}
+    <label>First Name:
+        <input type="text" name="firstname" value="{{user.firstname}}" required />
+    </label><br>
+
+    <label>Last Name:
+        <input type="text" name="lastname" value="{{user.lastname}}" required />
+    </label><br>
+
+    <button type="submit">Update</button>
+</form>
+
+
+</body>
+</html>

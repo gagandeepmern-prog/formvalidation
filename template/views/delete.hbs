@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    
+<head>
+    <link href="css/style.css" rel="stylesheet"/>
+</head>
+<body>
+  {{>header}}
+    <h1>this is update page</h1>
+    <p>this is paragraph option</p>
+    <td>
+  <form action="/delete/{{this._id}}" method="delete" onsubmit="return confirm('Are you sure you want to delete this item?');">
+    <button type="submit">Delete</button>
+  </form>
+</td>
+
+     {{>footer}}
+</body>
+</html>
